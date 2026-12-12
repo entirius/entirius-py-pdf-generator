@@ -25,5 +25,6 @@ LaTeX-based PDF generator — distribution `entirius-py-pdf-generator`, import `
 
 `pdf_generator/worker/latex.py`: `PDFGenerator` builds a LaTeX document from a JSON description
 (`document_contents`: headings, text, images, lines) with `pylatex`, then `generate_pdf(compiler=...)`
-shells out to a LaTeX engine (`xelatex`/`pdflatex`). Runtime deps: `pylatex`, `PyPDF2`.
+shells out to a LaTeX engine (`xelatex`/`pdflatex`). Runtime dep: `pylatex`;
+`pypdf` is a test dependency only (reads the generated PDF back).
 The generation test is skipped where the LaTeX engine is absent (CI).
