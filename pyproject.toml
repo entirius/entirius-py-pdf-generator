@@ -1,6 +1,6 @@
 [project]
 name = "entirius-py-pdf-generator"
-version = "2.0.0"
+version = "2.0.1"
 description = "LaTeX-based PDF generator from a JSON document, part of Entirius, the open-source modular ecommerce platform"
 keywords = ["pdf", "latex", "pylatex", "document-generation", "ecommerce", "entirius"]
 classifiers = [
