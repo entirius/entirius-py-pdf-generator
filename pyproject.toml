@@ -20,12 +20,11 @@ requires-python = ">=3.11"
 license = "MPL-2.0"
 dependencies = [
     "pylatex>=1.4",
-    "PyPDF2>=2.0",
 ]
 
 [project.optional-dependencies]
 dev  = ["ruff", "pre-commit"]
-test = ["pytest"]
+test = ["pytest", "pypdf>=7.0"]
 
 [project.urls]
 Homepage = "https://docs.entirius.com/"

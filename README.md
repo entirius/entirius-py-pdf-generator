@@ -40,7 +40,7 @@ pdf.generate_pdf(compiler="xelatex")
 ## Requirements
 
 - Python 3.11 or newer.
-- `pylatex` and `PyPDF2` (installed as dependencies).
+- `pylatex` (installed as a dependency).
 - A LaTeX engine (for example `xelatex`) on the system: `sudo apt install texlive-xetex`.
 
 ## Documentation
@@ -61,7 +61,7 @@ This library renders the PDF documents of the Entirius backend service (Volkanos
 ```shell
 make install     # sync dependencies (uv)
 make check       # lint + format check (ruff)
-make test        # test suite (pytest); the PDF test is skipped where xelatex is absent
+make test        # test suite (pytest); the PDF test is skipped where pdflatex is absent
 ```
 
 Development and agent instructions: https://github.com/entirius/entirius-py-pdf-generator/blob/develop/AGENTS.md
